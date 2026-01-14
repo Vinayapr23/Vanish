@@ -1,0 +1,26 @@
+cargo-features = ["edition2024"]
+
+[package]
+name = "vanish"
+version = "0.1.0"
+description = "Created with Arcium & Anchor"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "vanish"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build"]
+
+[dependencies]
+anchor-lang = "0.31.1"
+
+arcium-client = { default-features = false, version = "0.2.0" }
+arcium-macros = "0.2.0"
+arcium-anchor = "0.2.0"
